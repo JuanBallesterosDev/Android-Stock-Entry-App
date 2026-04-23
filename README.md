@@ -21,6 +21,9 @@ Build System: Gradle (Kotlin DSL)
 
 Screenshots
 
+<p align="center">
+  <img src="AppScreenshot.png" width="400" title="Android App Screenshot">
+</p>
 
 Project Structure
 The project follows Clean Architecture principles:
